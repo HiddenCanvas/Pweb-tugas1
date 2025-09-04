@@ -1,0 +1,402 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth; 
+}
+
+body {
+    background-color: #0F2A1A;
+    font-family: "Playfair Display", sans-serif;
+    color : #F1E9DA;
+    margin : 0;
+    padding : 0;
+    font-family: 'Cardo', serif;
+
+}
+
+/* ////////////////////////////////////////////////////////////// */
+
+
+/* ////////////////////////////////////////////////////////////// */
+
+header {
+    position : fixed;
+    top : 0; 
+    left : 0;
+    width : 100%;
+    display : flex;
+    z-index : 2 ;
+    background-color: rgba(15, 42, 26, 0.4);
+    backdrop-filter: blur(5px);
+    /* -webkit-backdrop-filter: blur(10px); Untuk kompatibilitas browser Safari */
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    /* padding : 15px 40px; */
+    background-color: transparent;
+    width: 100%;
+    border: 1px solid #F1E9DA; 
+    padding: 25px;
+    
+    margin-left: 0; 
+
+}
+
+
+nav a {
+    color: #F1E9DA;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 18px;
+    margin-left: 30px;
+    transition: color 0.3s ease;
+    justify-content: space-evenly;
+    font-family: 'Cardo', serif;
+    border-right: 1px solid #F1E9DA; 
+    border-left : 1px solid #F1E9DA;
+    padding: 0 30px; 
+}
+/* ////////////////////////////////////////////////////////////// */
+
+.hero {
+    justify-content: center;
+    text-align: center;
+    background-image : url('../gambar/Setapak.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh; 
+    display: flex;
+    flex-direction: column;
+}
+
+.hero h1 {
+    font-size: 150px;
+    margin: 0;
+    font-family: 'Cardo', serif;
+    font-weight: bold; 
+
+    color: #F1E9DA;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.hero h2 {
+    font-size: 30px;
+    margin: 0;
+    font-family: 'Cardo', serif;
+    font-weight: bold; 
+    color: #F1E9DA;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+
+
+/* ////////////////////////////////////////////////////////////// */
+
+.description {
+    text-align: center;
+    margin : 130px 150px;
+    font-size: 20px;
+    line-height: 1.5;
+    font-family: 'cardo', serif;
+}   
+.signature-image {
+    width: 40%;  
+    height: auto;
+    margin-top: 20px;
+}
+
+.description p {
+    margin-bottom: 0;
+    font-family: 'Cardo', serif;
+
+}
+
+/* ////////////////////////////////////////////////////////////// */
+
+/* ////////////////////////////////////////////////////////////// */
+
+
+.content-section {
+    padding: 25px 50px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    font-family: 'Cardo', serif;
+
+}
+
+/* Bagian atas (judul) */
+.upper-content {
+    text-align: center;
+    width: 100%;
+}
+
+.upper-content .tagline-atas {
+    font-family: 'Cardo', serif; 
+    letter-spacing: 5px;
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #F1E9DA; 
+}
+
+.upper-content .title {
+    font-size: 48px;
+    font-weight: bold;
+    font-family: 'Cardo', serif;
+    color: #F1E9DA; 
+}
+
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1200px;
+    gap: 80px; 
+    font-family: 'Cardo', serif;
+
+}
+
+.left-column {
+    flex: 1;
+}
+
+.concept-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.right-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center; 
+}
+
+.concept-text .tagline {
+    font-family: 'Cardo', serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: #F1E9DA;
+}
+
+.concept-text .title2 {
+    font-size: 32px;
+    font-weight: bold;
+    font-family: 'Cardo', serif;
+    margin-bottom: 20px;
+    color: #F1E9DA;
+}
+
+.concept-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #F1E9DA; 
+}
+
+.discover-link {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: 1px solid #F1E9DA; 
+    color: #F1E9DA;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+    /* transition: background-color 0.3s, color 0.3s; */
+}
+
+
+
+.discover-link:hover {
+    background-color: #F1E9DA;
+    color: #0F2A1A; 
+}
+
+.gambarkedua {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    max-width: 1200px;
+    gap: 70px;
+    margin-top: 50px;
+}
+
+.kosong {
+    width: 50%; 
+    flex-shrink: 0;
+}
+
+.kosong {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+    height: 100%;            
+}
+
+.logo-di-bagian-kosong {
+    max-width: 80%;
+    height: auto;
+}
+
+.gambar-kedua-container {
+    width: 35%;
+    flex-shrink: 0;
+}
+
+.gambar-kedua {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+
+.gallery {
+  text-align: center;
+  padding: 25px 0;
+  background-color: #0F2A1A;
+
+}
+ 
+.gallery h2 {
+  font-size: 70px;
+  margin-bottom: 20px;
+  color: #F1E9DA;
+  font-family: 'Cardo', serif;
+
+}
+
+.gallery p {
+    font-size: 50px;
+    color: #F1E9DA;
+    margin-bottom : 10px;
+    font-family: 'Cardo', serif;
+
+}
+.hutanhutan-container {
+  width: 80%; 
+  margin: 0 auto;
+  overflow-x: hidden; 
+  white-space: nowrap; 
+  position: relative;
+}
+
+/* Mengatur jalur (track) gambar */
+.hutanhutan-track {
+  display: flex;
+  transition: 0.5s ease; 
+  scroll-snap-type: x mandatory; 
+  overflow-x: auto; 
+}
+
+/* Mengatur setiap item gambar */
+.hutanhutan-item {
+  flex: 0 0 100%;
+  scroll-snap-align: center; 
+  position: relative;
+}
+
+.hutanhutan-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Styling Panah Navigasi */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 50%;
+  font-size: 24px;
+  z-index: 1;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+
+
+
+.image-wrapper img {
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover;
+    display: block;
+}
+
+
+
+/* Mengatur kontainer luar */
+.scrolling-text-section {
+  width: 100%;
+  padding: 50px 0;
+  background-color: #0F2A1A; 
+  overflow: hidden; 
+  white-space: nowrap; 
+}
+
+/* Mengatur bingkai pandang (viewport) */
+.scrolling-text-container {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Mengatur elemen teks yang akan dianimasikan */
+.scrolling-text {
+  display: inline-block;
+  animation: scroll-left 30s linear infinite; 
+  font-size: 80px; 
+  color: #F1E9DA;
+  font-family: 'cardo', serif; 
+  text-transform: uppercase;
+}
+
+/* Menambahkan efek transparan di tepi */
+.scrolling-text-container::before,
+.scrolling-text-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 70px; /* Lebar efek pudar */
+  z-index: 1;
+}
+
+.scrolling-text-container::before {
+  left: 0;
+  background: linear-gradient(to right, #0F2A1A, transparent); 
+}
+
+.scrolling-text-container::after {
+  right: 0;
+  background: linear-gradient(to left, #0F2A1A, transparent); 
+}
+
+
+/* Membuat animasi @keyframes */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0); /* Posisi awal */
+  }
+  100% {
+    transform: translateX(-50%); /* Posisi akhir (menggeser ke kiri sebesar 50%) */
+  }
+}
